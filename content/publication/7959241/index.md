@@ -2,7 +2,7 @@
 title: Efficient methods for verifying monotonicity of 2-additive fuzzy measures
 authors:
 - Gleb-Beliakov
-- Amaya, Chaquen Beliakov
+- Beliakov, Amaya Chaquen
 date: '2025-01-01'
 publishDate: '2025-10-13T08:07:48.885885+00:00'
 publication_types:
